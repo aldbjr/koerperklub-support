@@ -1,1 +1,89 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hilfe zum Spielhaus · Körperklub</title><link rel="stylesheet" href="stil.css"><header><a href="./">Körperklub</a></header><main><h1>Hilfe zum Spielhaus</h1><p>Körperklub ist ein Lernspiel für Kinder ab fünf Jahren. Tippe im Querformat auf eines der vier Zimmer. Klopfi begleitet dich beim Entdecken von Knochen, Organen, Sinnen und Muskeln.</p><h2>Welche Missionen sind kostenlos?</h2><p>Die erste Mission in jedem Zimmer ist frei. Mit dem einmaligen Kauf der Vollversion öffnen sich weitere acht Missionen. Wenn alle zwölf Stempel im Album sind, öffnen sich auch Knochenwirbel, Blubberbauch, Klanggarten und Muskelhüpfer.</p><h2>Wie stelle ich einen Kauf wieder her?</h2><p>Öffne über das Zahnrad den Bereich „Für Eltern“. Löse die Rechenaufgabe und wähle „Käufe wiederherstellen“. Verwende denselben Apple Account wie beim ursprünglichen Kauf.</p><h2>Ton und Bewegung</h2><p>Über das Zahnrad lassen sich Klopfis Stimme, Musik, Geräusche und ruhige Bewegung einzeln einstellen.</p><h2>Kontakt</h2><p>Schreibe bei Fragen an <a href="mailto:aldin.bajrami@gmail.com">aldin.bajrami@gmail.com</a>. Die App-Version und das Gerätemodell helfen bei technischen Fragen.</p></main><footer><nav><a href="./">Hilfe</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav></footer></html>
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Körperklub · Entdecke mit Klopfi deinen Körper</title>
+  <meta name="description" content="Ein Lernspiel für Kinder ab fünf. Vier Zimmer zum Ausprobieren, eine Kuschelpraxis und Klopfi zum Zuhören. Für iPhone und iPad.">
+  <meta name="theme-color" content="#fff9e9">
+  <link rel="canonical" href="https://aldbjr.github.io/koerperklub-support/">
+  <meta property="og:image" content="https://aldbjr.github.io/koerperklub-support/bilder/garten.webp">
+  <meta property="og:title" content="Körperklub · Komm mit ins Spielhaus!">
+  <meta property="og:description" content="Kinderspiel für iPhone und iPad ab 5 Jahren. Hier kannst du Klopfi hören und das Spielvideo anschauen.">
+  <link rel="icon" href="bilder/klopfi.webp">
+  <link rel="preload" href="bilder/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="spielhaus.css">
+  <script defer src="seite.js"></script>
+</head>
+<body id="oben">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+  <symbol id="play" viewBox="0 0 24 24"><path d="M5 5Q5 1 9 3L21 10Q24 12 21 14L9 21Q5 23 5 19Z" fill="currentColor"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><g stroke="currentColor" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4 5 9H2v6h3l5 5zM15 8q4 4 0 8m4-11q6 7 0 14"/></g></symbol>
+  <symbol id="star" viewBox="0 0 40 40"><path d="M17 5q3-6 6 0l4 8 9 1q5 1 0 6l-6 6 1 9q0 4-5 1l-6-4-8 4q-5 3-4-4l1-7-6-6q-4-5 2-6l8-1z" fill="#ffcf4c" stroke="#764416" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+</svg>
+<header><div class="wrap bar">
+  <a class="brand" href="#oben"><img src="bilder/klopfi.webp" width="56" height="58" alt="">Körper<span>klub</span></a>
+  <nav aria-label="Hauptmenü"><a href="#zimmer">Die Zimmer</a><a href="#eltern">Für Eltern</a><a href="#hilfe">Hilfe</a></nav>
+  <button class="listen" id="listen"><svg aria-hidden="true"><use href="#sound"/></svg><span>Klopfi anhören</span></button>
+  <audio id="clip" src="bilder/klopfi.mp3" preload="none"></audio>
+</div></header>
+<main>
+<section class="hero wrap" aria-labelledby="titel">
+  <div class="intro">
+    <p class="kicker"><svg aria-hidden="true"><use href="#star"/></svg>Für Kinder ab 5 Jahren</p>
+    <h1 id="titel">Was steckt in<br>deinem <em>Körper?<svg viewBox="0 0 234 20" aria-hidden="true"><path d="M5 15Q98-4 228 9" stroke="#ffc548" fill="none" stroke-linecap="round" stroke-width="8"/></svg></em></h1>
+    <p class="lead">Baue ein Skelett, finde den Platz der Organe und hör Teddys Herz schlagen. Klopfi zeigt dir sein Spielhaus!</p>
+    <a class="action" href="bilder/spielvideo.mp4" data-video><i><svg aria-hidden="true"><use href="#play"/></svg></i>Spielvideo ansehen <small>0:20</small></a>
+    <p class="platform">Kostenlos starten auf iPhone und iPad</p>
+  </div>
+  <div class="picture">
+    <div class="frame"><img src="bilder/garten.webp" alt="Klopfis Spielhaus im Grünen mit vier offenen Zimmern" width="1672" height="941" fetchpriority="high"></div>
+    <img class="mascot" src="bilder/klopfi.webp" alt="Klopfi, das winkende Herz mit Forscherhut" width="387" height="400">
+    <svg class="rays" viewBox="0 0 88 78" aria-hidden="true"><path d="M9 33 12 5M31 38 54 8M44 60 79 48" stroke="#ee7b39" stroke-width="9" stroke-linecap="round"/></svg>
+    <svg class="spark" aria-hidden="true"><use href="#star"/></svg>
+  </div>
+</section>
+<section class="rooms" id="zimmer" aria-labelledby="rooms-title">
+  <div class="wrap">
+    <h2 id="rooms-title">Vier Zimmer zum Entdecken</h2>
+    <p class="room-intro">Tippe auf ein Zimmer und schau dir die erste Aufgabe an.</p>
+    <div class="grid">
+      <a href="bilder/02-Knochen.jpg" class="room" data-room="bones"><img src="bilder/room-bones.webp" alt="" width="832" height="468"><span>Knochenwerkstatt<svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a href="bilder/04-Organe.jpg" class="room" data-room="organs"><img src="bilder/room-organs.webp" alt="" width="832" height="468"><span>Organlabor<svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a href="bilder/05-Sinne.jpg" class="room" data-room="senses"><img src="bilder/room-senses.webp" alt="" width="832" height="468"><span>Sinnesstudio<svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a href="bilder/06-Muskeln.jpg" class="room" data-room="motion"><img src="bilder/room-motion.webp" alt="" width="832" height="468"><span>Muskelarena<svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+    </div>
+  </div>
+</section>
+<section class="parents wrap" id="eltern" aria-labelledby="price">
+  <div class="bear"><img src="bilder/toni.webp" alt="Teddy Toni mit Stethoskop" width="387" height="400" loading="lazy"><svg aria-hidden="true"><use href="#star"/></svg></div>
+  <div>
+    <p class="over">Für Eltern</p>
+    <h2 id="price">Was ist kostenlos?</h2>
+    <p>Die erste Mission in jedem der vier Zimmer, die Kuschelpraxis und Teddys Praxis bleiben kostenlos. Ihr könnt sie so oft spielen, wie ihr möchtet.</p>
+    <p>Mit der <strong>Vollversion für einmalig 2,99&nbsp;€</strong> kommen acht Missionen hinzu. Nach zwölf Stempeln im Album öffnen sich vier weitere Spiele. Der Kauf ist durch eine Rechenaufgabe im Elternbereich geschützt.</p>
+    <p class="note">Preis in Deutschland und Österreich. In der Schweiz kostet die Vollversion einmalig 3,00&nbsp;CHF. Kein Abo.</p>
+    <a class="store" href="https://apps.apple.com/app/id6843186869">Nach Freigabe im App Store <svg aria-hidden="true"><use href="#arr"/></svg></a>
+
+  </div>
+</section>
+<section class="faq" id="hilfe"><div class="wrap">
+  <h2>Hilfe zum Spielhaus</h2>
+  <details><summary>Wie geht es los?</summary><p>Halte das iPhone oder iPad quer und tippe auf ein Zimmer. Wähle die erste Mission. Ziehe ein Teil an seinen Platz oder tippe erst auf das Teil und dann auf sein Ziel.</p></details>
+  <details><summary>Wie stelle ich die Vollversion wieder her?</summary><p>Öffne über das Zahnrad den Bereich „Für Eltern“. Löse die Rechenaufgabe und wähle „Käufe wiederherstellen“. Verwende denselben Apple Account wie beim ursprünglichen Kauf.</p></details>
+  <details><summary>Wo ändere ich Stimme, Musik und Bewegung?</summary><p>Tippe auf das Zahnrad. Dort kannst du Vorlesen, Musik und Spielgeräusche einzeln einstellen. „Ruhige Bewegung“ reduziert Animationen.</p></details>
+  <details><summary>Wie wechsle ich die Sprache?</summary><p>In der mehrsprachigen Version tippst du unter dem Zahnrad auf die Weltkugel und wählst Deutsch, Englisch, Französisch, Spanisch, Russisch oder Bosnisch. Die Auswahl wird auf dem Gerät gespeichert. Fehlt auf deinem Gerät die passende Vorlesestimme, kannst du die Texte weiterhin lesen.</p></details>
+  <details><summary>Braucht mein Kind ein Konto?</summary><p>Das Spiel kommt ohne Anmeldung und Werbung aus. Der Spielstand bleibt auf dem Gerät. Für den Kauf und das Wiederherstellen der Vollversion brauchst du eine Verbindung zum App Store.</p></details>
+  <p>Weitere Fragen? Schreib uns an <a href="mailto:aldin.bajrami@gmail.com">aldin.bajrami@gmail.com</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Aldin Bajrami</span><nav aria-label="Weitere Informationen"><a href="#oben">Nach oben</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav></div></footer>
+<dialog id="viewer" aria-labelledby="caption">
+  <div class="dialogbar"><h2 id="caption">Spielvideo</h2><button class="close" aria-label="Schließen" autofocus><svg aria-hidden="true"><use href="#x"/></svg></button></div>
+  <video controls playsinline preload="none" src="bilder/spielvideo.mp4" aria-label="Vier Aufgaben aus Körperklub" hidden><track kind="captions" label="Deutsch" srclang="de" src="klopfi.vtt"></video>
+  <img id="shot" alt="" hidden>
+  <p id="hint"></p>
+</dialog>
+</body></html>
